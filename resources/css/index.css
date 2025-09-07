@@ -1,0 +1,165 @@
+/* Fonts */
+/* oswald-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/oswald-v56-latin-regular.woff2') format('woff2');
+}
+/* oswald-700 - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/oswald-v56-latin-700.woff2') format('woff2');
+}
+
+/* lato-regular - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/lato-v24-latin-regular.woff2') format('woff2');
+}
+/* lato-italic - latin */
+@font-face {
+  font-display: swap;
+  font-family: 'Lato';
+  font-style: italic;
+  font-weight: 400;
+  src: url('../fonts/lato-v24-latin-italic.woff2') format('woff2');
+}
+
+/* General Styling */
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: #0b0b0c;
+  color: #fff;
+  font-family: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Oswald';
+  font-weight: 700;
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: white;
+}
+
+a:hover {
+  color: #a0a0a5;
+  text-decoration: none;
+}
+
+/* Header Styling */
+
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  background-color: #141416;
+  border-bottom: 0.06rem solid #2a2a2d;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+}
+
+#jj-text-logo {
+  height: 4.69rem;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.jj-nav {
+  list-style: none;
+  margin: 1rem;
+  padding: 0;
+  display: flex;
+  gap: 1.25rem;
+}
+
+/* Hero Styling */
+.jj-hero {
+  padding-top: 5rem;
+  text-align: center;
+  background-image: url("/resources/images/McLaren\ F1.jpg");
+  background-size: cover;
+  height: 32rem;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#jj-hero-text {
+  background-color: rgba(20, 20, 22, 0.85);
+  width: 100%;
+}
+
+#jj-hero-text > h1,
+#jj-hero-text > h2 {
+  margin: 0;
+}
+
+#jj-hero-text h2 {
+  font-style: italic;
+}
+
+/* Portfolio Styling */
+.jj-portfolio {
+  display: flex;
+  justify-content: space-around;
+}
+
+.jj-portfolio img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  height: 25rem;
+  border-radius: 2rem;
+}
+
+/* Team Styling */
+#jj-team {
+  position: relative;
+}
+
+#jj-team::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  background-image: url("/resources/images/racetrack.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.25;
+}
+
+.jj-team {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-around;
+}
+
+.jj-team img {
+  height: 25rem;
+  border-radius: 2rem;
+}
